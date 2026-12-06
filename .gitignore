@@ -1,0 +1,12 @@
+.env
+.env.*
+*.yml
+*.yaml
+*.properties
+*.p8
+*.pem
+*.key
+build/
+.gradle/
+.idea/
+.DS_Store
